@@ -32,7 +32,9 @@ Based on my analysis, I would recommend the following steps to reduce customer c
 - Introduce more affordable plans for customers with high monthly bills to help improve customer retention.
 
 ## Project Notebook
+
 [View the complete Python project](Customer_Churn_Analysis.ipynb)
+
 ## Conclusion
 In this project, I used Python to analyze why customers leave a company.
 Through data cleaning, exploratory data analysis, and data visualization, I found that churn was linked to contract type, payment method, internet service, customer tenure, and monthly charges.
